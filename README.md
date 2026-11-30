@@ -68,6 +68,7 @@ Open data on confirmed scams, useful for research, ML training, and replication.
 - [SCAM Database (CoinGecko)](https://www.coingecko.com/en/categories/scam) - Tokens flagged on CoinGecko.
 - [RektRadar — Open Scams Dataset](https://rektradar.io/blog/) - Aggregated rug-pull and honeypot data with deployer addresses, daily refreshed.
 - [The DAO Hack Database](https://medium.com/coinmonks/dao-hacks-explained) - Historical record of DeFi exploits (broader than just scams).
+- [crypto-scam-glossary](https://github.com/cryptostrapon/crypto-scam-glossary) - Open glossary of crypto scam vectors, with mechanics, red flags and recovery steps.
 
 ## Articles & Research
 
